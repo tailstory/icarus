@@ -1,0 +1,135 @@
+/*
+  UI Toolkit stylesheet (USS). Same idea as CSS on the web: selectors pick elements
+  by class (.name), properties style them. ColonyHud.cs builds the elements and adds
+  these class names. Edit values here and the HUD updates, even while playing.
+  Sizes are in pixels at 1920x1080; the PanelSettings asset scales them to your screen.
+*/
+
+.hud-panel {
+    position: absolute;
+    left: 16px;
+    top: 16px;
+    width: 470px;
+    padding: 14px;
+    background-color: rgba(12, 14, 22, 0.88);
+    border-radius: 8px;
+    border-width: 1px;
+    border-color: rgba(120, 160, 220, 0.35);
+}
+
+.hud-label {
+    color: rgb(225, 230, 240);
+    font-size: 17px;
+    margin: 1px 0;
+    padding: 0;
+    white-space: normal;
+}
+
+.hud-title {
+    font-size: 22px;
+    -unity-font-style: bold;
+    color: rgb(255, 255, 255);
+}
+
+.hud-cold {
+    color: rgb(140, 190, 255);
+}
+
+.hud-section {
+    margin-top: 8px;
+}
+
+.hud-dim {
+    color: rgb(160, 168, 185);
+    font-size: 15px;
+}
+
+.colonist-row {
+    flex-direction: row;
+    align-items: center;
+    margin: 2px 0;
+}
+
+.colonist-swatch {
+    width: 14px;
+    height: 14px;
+    margin-right: 8px;
+    border-radius: 2px;
+}
+
+.warmth-bar {
+    width: 90px;
+    height: 10px;
+    margin-right: 8px;
+    background-color: rgb(40, 44, 58);
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.warmth-fill {
+    height: 100%;
+    background-color: rgb(255, 150, 60);
+}
+
+.tool-row {
+    flex-direction: row;
+    margin-top: 10px;
+}
+
+.tool-button {
+    flex-grow: 1;
+    height: 38px;
+    margin: 0 3px 0 0;
+    font-size: 15px;
+    color: rgb(225, 230, 240);
+    background-color: rgb(40, 46, 62);
+    border-width: 1px;
+    border-color: rgb(70, 80, 105);
+    border-radius: 5px;
+}
+
+.tool-button:hover {
+    background-color: rgb(58, 66, 88);
+}
+
+.tool-button--selected {
+    background-color: rgb(70, 110, 190);
+    border-color: rgb(150, 190, 255);
+    -unity-font-style: bold;
+}
+
+.tool-button--selected:hover {
+    background-color: rgb(85, 125, 205);
+}
+
+.name-tag {
+    position: absolute;
+    color: rgb(255, 255, 255);
+    font-size: 15px;
+    -unity-font-style: bold;
+    -unity-text-outline-width: 1px;
+    -unity-text-outline-color: rgb(0, 0, 0);
+    translate: -50% -100%;
+}
+
+.game-over {
+    position: absolute;
+    left: 50%;
+    top: 45%;
+    translate: -50% -50%;
+    width: 560px;
+    padding: 28px;
+    align-items: center;
+    background-color: rgba(12, 14, 22, 0.94);
+    border-radius: 10px;
+    border-width: 2px;
+    border-color: rgb(150, 190, 255);
+}
+
+.game-over-text {
+    font-size: 30px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    color: rgb(255, 255, 255);
+    margin-bottom: 16px;
+}
